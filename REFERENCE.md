@@ -45,4 +45,3 @@ Data type: `Optional[Stdlib::HTTPUrl]`
 Absolute URL to a maven binary tarball.
 
 Default value: `undef`
-
